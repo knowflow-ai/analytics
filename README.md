@@ -400,13 +400,13 @@ src/knowflow_analytics/
 - **微信公众号**：KnowFlow 企业知识库
 - **交流群**：加微信 `skycode007`，备注“加群”
 - **更新日志**：[CHANGELOG.md](CHANGELOG.md)
-- **问题反馈**：本仓库已停止维护，不再处理 Issue，欢迎到 [KnowWork](https://github.com/knowflow-ai/KnowWork/issues) 交流
+- **问题反馈**：[GitHub Issues](https://github.com/knowflow-ai/analytics/issues)
 - **KnowFlow 社区**：[社区与支持](https://github.com/knowflow-ai/KnowFlow#%E7%A4%BE%E5%8C%BA%E4%B8%8E%E6%94%AF%E6%8C%81)
 
 ---
 
 ## 贡献与许可
 
-本仓库已停止维护，不再接收 Issue 和 Pull Request。
+Issue 和 Pull Request 都欢迎。涉及 Mapper、Parser、S2SQL、Corrector、Translator、路由或执行的改动，请说明所影响的阶段、输入输出和失败行为，并补对应契约测试。不要在运行时代码中加入面向某个数据集、业务名或基准题措辞的修复分支。
 
 KnowFlow Analytics 使用 [Apache License 2.0](LICENSE)。

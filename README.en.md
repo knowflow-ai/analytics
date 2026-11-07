@@ -400,13 +400,13 @@ Production deployments should still use a dedicated read-only database account, 
 - **WeChat official account**: KnowFlow 企业知识库
 - **Community group**: add WeChat `skycode007` and include “加群” in your request
 - **Changelog**: [CHANGELOG.en.md](CHANGELOG.en.md)
-- **Issue tracker**: this repository is no longer maintained and issues are no longer handled; you are welcome to join us at [KnowWork](https://github.com/knowflow-ai/KnowWork/issues)
+- **Issue tracker**: [GitHub Issues](https://github.com/knowflow-ai/analytics/issues)
 - **KnowFlow community**: [Community and support](https://github.com/knowflow-ai/KnowFlow#%E7%A4%BE%E5%8C%BA%E4%B8%8E%E6%94%AF%E6%8C%81)
 
 ---
 
 ## Contributing and license
 
-This repository is no longer maintained and no longer accepts issues or pull requests.
+Issues and pull requests are welcome. Changes to the mapper, parser, S2SQL, correctors, translator, routing, or execution must name the affected stage, preserve its input/output and failure contract, and add corresponding contract tests. Runtime branches for one dataset, business name, or benchmark wording are not accepted.
 
 KnowFlow Analytics is licensed under the [Apache License 2.0](LICENSE).

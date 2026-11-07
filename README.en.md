@@ -2,15 +2,6 @@
 
 English | [简体中文](README.md) | [Website](https://www.knowflowchat.cn) | [Video tour](https://weixin.qq.com/sph/A3Ihzc7U1) | [Changelog](CHANGELOG.en.md) | [Community and support](#community-and-support)
 
-> [!IMPORTANT]
-> **KnowFlow Analytics is no longer maintained. Our analytics work continues in [KnowWork](https://github.com/knowflow-ai/KnowWork).**
->
-> Thank you to everyone who tried it, filed issues and contributed code.
->
-> Building the semantic layer taught us that governed definitions alone don't make answers accurate. The agent also has to take more steps on top of them: query, attribute, check its own work, and say plainly when a question can't be answered. The team now works full-time on KnowWork, building harness-based analytics on DeepSeek Harness (DSH), and what we learned here about semantic modelling and governed S2SQL comes with us. To be clear, the open-source edition of KnowWork is currently the agent platform layer; analytics is part of the commercial edition.
->
-> This repository will stay up, and the code remains free to use and fork under Apache 2.0. There will be no new releases, and we are no longer able to respond to issues or pull requests. To keep following our analytics work, please star [KnowWork](https://github.com/knowflow-ai/KnowWork).
-
 **An open-source semantic layer and governed query engine for AI agents and data applications.**
 
 KnowFlow Analytics maintains metrics, dimensions, business terms, dimension values, entity relationships, and aggregation rules in a reviewed, versioned semantic model. The same model can serve natural-language analytics, AI agents, structured query APIs, embedded data applications, and regression evaluation. You do not need to rebuild business meaning independently in every prompt and few-shot set.

@@ -2,6 +2,15 @@
 
 [English](README.en.md) | 简体中文 | [官网](https://www.knowflowchat.cn) | [视频介绍](https://weixin.qq.com/sph/A3Ihzc7U1) | [更新日志](CHANGELOG.md) | [社区与支持](#社区与支持)
 
+> [!IMPORTANT]
+> **KnowFlow Analytics 已停止维护，问数方向的后续工作都在 [KnowWork](https://github.com/knowflow-ai/KnowWork)。**
+>
+> 谢谢每一位试用过、提过 Issue、帮忙改过代码的朋友。
+>
+> 做语义层这段时间我们发现，问数要答得准，光把口径管住还不够，还得让 Agent 在这套口径上多走几步，查数、归因、自己核对，查不了就把原因说清楚。所以团队已经全力转到 KnowWork，基于 DeepSeek Harness（DSH）做 harness 问数。这里攒下的语义建模和 S2SQL 治理经验，都会带过去。顺带说明，KnowWork 开源版目前是 Agent 平台这一层，智能问数在商业版里。
+>
+> 仓库会一直保留，代码照常可以使用和 fork，许可证仍是 Apache 2.0。之后不再发版，Issue 和 PR 也没法再逐一回复，还请见谅。想继续关注问数方向，欢迎去 [KnowWork](https://github.com/knowflow-ai/KnowWork) 点个 Star。
+
 **面向 AI Agent 与数据应用的开源语义层和受治理查询引擎。**
 
 KnowFlow Analytics 把指标、维度、业务术语、维度值、实体关系和聚合口径维护成一份经过审核、可版本化的语义模型。同一份模型可以服务自然语言问数、AI Agent、结构化查询 API、嵌入式数据应用和回归评测，不需要为每个入口重复维护 Prompt 与 Few-shot。
@@ -391,13 +400,13 @@ src/knowflow_analytics/
 - **微信公众号**：KnowFlow 企业知识库
 - **交流群**：加微信 `skycode007`，备注“加群”
 - **更新日志**：[CHANGELOG.md](CHANGELOG.md)
-- **问题反馈**：[GitHub Issues](https://github.com/knowflow-ai/analytics/issues)
+- **问题反馈**：本仓库已停止维护，不再处理 Issue，欢迎到 [KnowWork](https://github.com/knowflow-ai/KnowWork/issues) 交流
 - **KnowFlow 社区**：[社区与支持](https://github.com/knowflow-ai/KnowFlow#%E7%A4%BE%E5%8C%BA%E4%B8%8E%E6%94%AF%E6%8C%81)
 
 ---
 
 ## 贡献与许可
 
-Issue 和 Pull Request 都欢迎。涉及 Mapper、Parser、S2SQL、Corrector、Translator、路由或执行的改动，请说明所影响的阶段、输入输出和失败行为，并补对应契约测试。不要在运行时代码中加入面向某个数据集、业务名或基准题措辞的修复分支。
+本仓库已停止维护，不再接收 Issue 和 Pull Request。
 
 KnowFlow Analytics 使用 [Apache License 2.0](LICENSE)。
